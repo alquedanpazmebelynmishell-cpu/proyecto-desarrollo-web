@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>My Little World | BTS</title>
+    <title>Desarrollo Web | My Little World</title>
 
     <!-- BOOTSTRAP 5 -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
@@ -38,7 +38,7 @@
             line-height: 1.7;
         }
 
-        /* NAVBAR */
+        /* MENÚ DE NAVEGACIÓN */
 
         .navbar {
             background-color: var(--morado);
@@ -63,12 +63,7 @@
         /* PORTADA */
 
         .hero {
-            background: linear-gradient(
-                135deg,
-                #b99bd4,
-                #80649c
-            );
-
+            background: linear-gradient(135deg, #b99bd4, #80649c);
             color: white;
             text-align: center;
             padding: 100px 20px;
@@ -155,7 +150,7 @@
             border-radius: 15px;
         }
 
-        /* CONTACTO */
+        /* FORMULARIO */
 
         .form-control {
             border-radius: 10px;
@@ -167,7 +162,7 @@
             box-shadow: 0 0 0 0.2rem rgba(185, 155, 212, 0.25);
         }
 
-        /* FOOTER */
+        /* PIE DE PÁGINA */
 
         footer {
             background-color: var(--morado);
@@ -186,7 +181,7 @@
             color: #f2dafa;
         }
 
-        /* DISEÑO RESPONSIVO */
+        /* DISEÑO RESPONSIVO PARA CELULARES Y TABLETS */
 
         @media (max-width: 768px) {
 
@@ -218,7 +213,8 @@
 
 <body>
 
-    <!-- MENÚ DE NAVEGACIÓN -->
+    <!-- ENCABEZADO Y MENÚ DE NAVEGACIÓN -->
+
     <header>
 
         <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
@@ -255,7 +251,7 @@
                         </li>
 
                         <li class="nav-item">
-                            <a class="nav-link" href="#servicios">Contenido</a>
+                            <a class="nav-link" href="#servicios">Servicios/Productos</a>
                         </li>
 
                         <li class="nav-item">
@@ -274,36 +270,54 @@
 
         </nav>
 
-    </header>
+        <!-- INICIO Y PRESENTACIÓN DEL PROYECTO -->
 
-    <main>
-
-        <!-- INICIO -->
         <section id="inicio" class="hero">
 
             <div class="container">
 
                 <h1>Bienvenidos a My Little World 💜</h1>
 
-                <p>
-                    Un pequeño mundo dedicado a BTS
-                    y especialmente a Kim Taehyung.
+                <h2 class="h4 mt-3">
+                    Un proyecto dedicado a BTS y especialmente a Kim Taehyung (V).
+                </h2>
+
+                <h3 class="h6 mt-3">
+                    Estudiante: Mebelyn Mishell Alquedán Paz
+                </h3>
+
+                <p class="mt-3">
+                    Objetivo: compartir información, música y contenido
+                    sobre BTS en un espacio digital organizado,
+                    accesible y adaptable a distintos dispositivos.
                 </p>
 
-                <a href="#nosotros" class="btn btn-light rounded-pill px-4 mt-3">
+                <a href="#nosotros"
+                   class="btn btn-light rounded-pill px-4 mt-3">
+
                     Conoce nuestro mundo
+
                 </a>
 
             </div>
 
         </section>
 
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+
+    <main>
+
         <!-- QUIÉNES SOMOS -->
+
         <section id="nosotros" class="seccion">
 
             <div class="container">
 
-                <h2 class="titulo-seccion">¿Quiénes Somos?</h2>
+                <h2 class="titulo-seccion">
+                    ¿Quiénes Somos?
+                </h2>
 
                 <div class="row align-items-center g-4">
 
@@ -363,7 +377,8 @@
 
         </section>
 
-        <!-- SERVICIOS Y CONTENIDO -->
+        <!-- SERVICIOS Y PRODUCTOS -->
+
         <section id="servicios" class="seccion bg-white">
 
             <div class="container">
@@ -375,6 +390,7 @@
                 <div class="row g-4">
 
                     <!-- TARJETA BTS -->
+
                     <div class="col-md-4">
 
                         <article class="card p-3">
@@ -384,7 +400,9 @@
                                 <i class="bi bi-music-note-beamed display-3"
                                    style="color: #80649c;"></i>
 
-                                <h3 class="card-title mt-3">BTS</h3>
+                                <h3 class="card-title mt-3">
+                                    BTS
+                                </h3>
 
                                 <p class="card-text">
                                     Conoce más sobre el grupo,
@@ -396,7 +414,9 @@
                                    target="_blank"
                                    rel="noopener noreferrer"
                                    class="btn btn-morado">
+
                                     Conocer BTS
+
                                 </a>
 
                             </div>
@@ -406,6 +426,7 @@
                     </div>
 
                     <!-- TARJETA TAEHYUNG -->
+
                     <div class="col-md-4">
 
                         <article class="card p-3">
@@ -429,7 +450,9 @@
                                    target="_blank"
                                    rel="noopener noreferrer"
                                    class="btn btn-morado">
+
                                     Ver Instagram
+
                                 </a>
 
                             </div>
@@ -439,6 +462,7 @@
                     </div>
 
                     <!-- TARJETA MÚSICA -->
+
                     <div class="col-md-4">
 
                         <article class="card p-3">
@@ -474,7 +498,8 @@
 
         </section>
 
-        <!-- VIDEO -->
+        <!-- VIDEO DE YOUTUBE -->
+
         <section id="video" class="seccion">
 
             <div class="container">
@@ -517,6 +542,7 @@
         </section>
 
         <!-- INFORMACIÓN COMPLEMENTARIA -->
+
         <aside class="seccion bg-white">
 
             <div class="container text-center">
@@ -540,11 +566,14 @@
         </aside>
 
         <!-- CONTACTO -->
+
         <section id="contacto" class="seccion">
 
             <div class="container">
 
-                <h2 class="titulo-seccion">Contacto</h2>
+                <h2 class="titulo-seccion">
+                    Contacto
+                </h2>
 
                 <div class="row justify-content-center">
 
@@ -559,7 +588,7 @@
                                     ¡Escríbeme!
                                 </p>
 
-                                <form action="mailto:mebelynalquedan8@gmail.com"
+                                <form action="mailto:mebelynalquedan@gmail.com"
                                       method="post"
                                       enctype="text/plain">
 
@@ -567,7 +596,9 @@
 
                                         <label for="nombre"
                                                class="form-label">
+
                                             Nombre
+
                                         </label>
 
                                         <input type="text"
@@ -583,7 +614,9 @@
 
                                         <label for="correo"
                                                class="form-label">
+
                                             Correo electrónico
+
                                         </label>
 
                                         <input type="email"
@@ -599,7 +632,9 @@
 
                                         <label for="asunto"
                                                class="form-label">
+
                                             Asunto
+
                                         </label>
 
                                         <input type="text"
@@ -615,7 +650,9 @@
 
                                         <label for="mensaje"
                                                class="form-label">
+
                                             Mensaje
+
                                         </label>
 
                                         <textarea class="form-control"
@@ -631,8 +668,10 @@
 
                                         <button type="submit"
                                                 class="btn btn-morado">
+
                                             Enviar mensaje
                                             <i class="bi bi-send"></i>
+
                                         </button>
 
                                     </div>
@@ -648,11 +687,12 @@
                 </div>
 
                 <!-- DATOS DE CONTACTO -->
+
                 <div class="text-center mt-5">
 
                     <p>
                         <i class="bi bi-envelope-fill"></i>
-                        mebelynalquedan8@gmail.com
+                        mebelynalquedan@gmail.com
                     </p>
 
                     <p>
@@ -662,24 +702,30 @@
 
                     <p>
                         <i class="bi bi-geo-alt-fill"></i>
-                        Proyecto digital - Ecuador
+                        Santo Domingo, Ecuador
                     </p>
 
                     <p>
                         Instagram:
+
                         <a href="https://www.instagram.com/bts.bighitofficial/"
                            target="_blank"
                            rel="noopener noreferrer">
+
                             BTS Oficial
+
                         </a>
                     </p>
 
                     <p>
                         YouTube:
+
                         <a href="https://www.youtube.com/@BTS"
                            target="_blank"
                            rel="noopener noreferrer">
+
                             Canal oficial de BTS
+
                         </a>
                     </p>
 
@@ -692,6 +738,7 @@
     </main>
 
     <!-- PIE DE PÁGINA -->
+
     <footer>
 
         <div class="container">
@@ -700,9 +747,9 @@
                 My Little World 💜
             </p>
 
-            <p>
-                Estudiante: Alquedán Paz Mebelyn Mishell
-            </p>
+            <h3 class="h6 fw-bold">
+                Estudiante: Mebelyn Mishell Alquedán Paz
+            </h3>
 
             <p>
                 Asignatura: Desarrollo de Aplicaciones Web
@@ -717,13 +764,17 @@
                 <a href="https://www.instagram.com/bts.bighitofficial/"
                    target="_blank"
                    rel="noopener noreferrer">
+
                     <i class="bi bi-instagram fs-4"></i>
+
                 </a>
 
                 <a href="https://www.youtube.com/@BTS"
                    target="_blank"
                    rel="noopener noreferrer">
+
                     <i class="bi bi-youtube fs-4"></i>
+
                 </a>
 
             </div>
@@ -733,8 +784,10 @@
     </footer>
 
     <!-- JAVASCRIPT DE BOOTSTRAP -->
+
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
     </script>
 
 </body>
+
 </html>
